@@ -11,5 +11,9 @@ class Settings:
     language: str = "fr-FR"
     database_path: str = os.getenv("JARVIS_DB_PATH", "jarvis_memory.sqlite3")
     enable_system_actions: bool = os.getenv("JARVIS_ENABLE_SYSTEM_ACTIONS", "false").lower() == "true"
+    
+    # Voice module settings (v0.2)
+    enable_voice: bool = os.getenv("JARVIS_ENABLE_VOICE", "false").lower() == "true"
+    vosk_model_path: str = os.getenv("JARVIS_VOSK_MODEL_PATH", "models/vosk-model-fr")
 
 settings = Settings()
