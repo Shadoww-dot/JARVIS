@@ -9,4 +9,10 @@ __pycache__/
 *.sqlite3
 .DS_Store
 .vscode/
-.idea/
+*.egg-info/
+
+# Voice models and generated audio
+models/vosk-model*
+*.wav
+*.mp3
+*.ogg
